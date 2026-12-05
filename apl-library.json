@@ -1,0 +1,20 @@
+{
+  "name": "lhotse",
+  "package": "lhotse",
+  "version": "1.0.0",
+  "title": "مكتبة lhotse — مكتبة lhotse للغة APL للغة APL",
+  "description": "مكتبة lhotse للغة APL. كلمات عربية للغة APL تلف حزمة lhotse.",
+  "entry": "lhotse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lhotse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lhotse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lhotse"
+}
