@@ -3,7 +3,7 @@
  "package": "lhotse",
  "version": "1.0.0",
  "title": "مكتبة lhotse للغة APL",
- "description": "مكتبة lhotse للغة APL. كلمات عربية للغة APL تلف حزمة lhotse.",
+ "description": "تحضير بيانات تدريب نماذج الكلام بأسماء عربية: المصفوفات الصوتية وتحميلها.",
  "entry": "lhotse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
